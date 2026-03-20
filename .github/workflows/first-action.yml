@@ -1,0 +1,15 @@
+name: First Workflow
+
+#When the workflow will be executed
+on: workflow_dispatch
+
+#The work that should be done
+jobs: 
+  first-job:
+    runs-on: windows-2022
+    steps:
+      - name: Print greeting
+        run: echo "Hello World!"
+      - name: Print goodbye
+        run: echo "Done - bye!"
+        
